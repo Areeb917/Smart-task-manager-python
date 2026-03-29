@@ -75,28 +75,28 @@ Example flow:
 ## 📷 Screenshots
 
 ### Main Menu
-![Main Menu](Screenshots/0. Exit.png)
+![Main Menu](Screenshots/menu.png)
 
 ### Adding a Task
-![Adding a Task](Screenshots/1. Add task.png)
+![Adding a Task](Screenshots/add_task.png)
 
 ### Task List View
-![Task List View](Screenshots/2. View all tasks.png)
+![Task List](Screenshots/view_tasks.png)
 
 ### Task List Output
-![Task List Output](Screenshots/2. View all tasks output.png)
+![Tasks Output](Screenshots/tasks_output.png)
 
-### Marking a Task as Completed
-![Completed Tasks](Screenshots/3. Mark task as completed.png)
+### Completed Task
+![Completed](Screenshots/complete_task.png)
 
-### Sorted Tasks View
-![Sorted Tasks View](Screenshots/6. Sort tasks.png)
+### Sorted Tasks
+![Sorted Tasks](Screenshots/sorted_tasks.png)
 
 ### Summary View
-![Summary View](Screenshots/8. View task summary.png)
+![Summary](Screenshots/summary.png)
 
-### Task Added Confirmation
-![Task Added Confirmation](Screenshots/Task 'Read Python Essentials PPT' added successfully..png)
+### Task Added
+![Task Added](Screenshots/task_added.png)
 
 ## Tech Used
 
